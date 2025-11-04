@@ -1,4 +1,4 @@
-Public test frontend for the project: https://validator-frontend-tau.vercel.app/
+Public test frontend: https://validator-frontend-tau.vercel.app/
 <!--
 
 **Here are some ideas to get you started:**
